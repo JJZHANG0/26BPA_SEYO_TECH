@@ -1,0 +1,9 @@
+{
+  "name": "a-life-in-memories",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "python3 serve.py",
+    "check": "node scripts/check.mjs"
+  }
+}

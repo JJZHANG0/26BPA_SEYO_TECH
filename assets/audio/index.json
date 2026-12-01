@@ -1,0 +1,398 @@
+{
+  "year-1953": {
+    "hash": "a79f49cd32301ab15fa23e34554856edb7af6a723064adeeec3fce0d6404b19b",
+    "duration": 43.78
+  },
+  "year-1954": {
+    "hash": "8ed506cd932dc46d4ec05a75dc44111c79c6981d053882fb35ee5090e583cb02",
+    "duration": 41.48
+  },
+  "year-1955": {
+    "hash": "07ac23855c5196e7a38ec7bccf305d471d5e0d81ce1f7ce93df74c8b00c1362f",
+    "duration": 40.2
+  },
+  "chapter-01": {
+    "hash": "96b96de0c67f60e153beef5712ebef6fa0255ce3e1f1d1ac451b0ce60404c82a",
+    "duration": 27.14
+  },
+  "year-1956": {
+    "hash": "01a41fe94b84240623c7b4b79f40bd8bf8eea946540a6327ccb005c79dee083a",
+    "duration": 41.82
+  },
+  "year-1957": {
+    "hash": "91112d7895f011cd6310aa8cafc00e6eafd88f923477dceb7f112eb775665072",
+    "duration": 42.37
+  },
+  "year-1958": {
+    "hash": "a8fc3618f24003042246b66219bdb6e0fd05f42b70bf31d3bf20eb80fc81fba3",
+    "duration": 36.31
+  },
+  "chapter-02": {
+    "hash": "1a732864a652166e07001b31881d070fabea0dfea63c559cd7795406306fe947",
+    "duration": 24.61
+  },
+  "year-1959": {
+    "hash": "79034f6294458d9ee7599f1b3634d160f4ddb89981b772b47dd6405ff7c512af",
+    "duration": 37.56
+  },
+  "year-1960": {
+    "hash": "1cd74bf48163db5db3c2bfa44d121a43ed1e4d64fc7d1bd472199fdcc8e7db35",
+    "duration": 38.61
+  },
+  "year-1961": {
+    "hash": "ddbcb1dea36298ec9e2446825ef73d9c58f2c78a558d206ff02ebae3f387fbb3",
+    "duration": 40.96
+  },
+  "chapter-03": {
+    "hash": "7d895f61550db2a4dee01eef3188b3580eb2fc644ea04233813e2148c849cc3a",
+    "duration": 25.34
+  },
+  "year-1962": {
+    "hash": "2f632e83c778b5429cc346ce9beb6e20b95c28a621ab93a8f725cc920345ae1f",
+    "duration": 41.12
+  },
+  "year-1963": {
+    "hash": "6633734acf87565a2c0cb5a4c6550fdb825d1ae7ed4d02c8eb648e1175068c9c",
+    "duration": 41.59
+  },
+  "year-1964": {
+    "hash": "e002f2cbfe3c2e5ddd9b6c9d0fd8538593b081721e3221ac952737e20758950d",
+    "duration": 43.91
+  },
+  "chapter-04": {
+    "hash": "815d12eafa02ee1b7749b802d8c7da545e471ddc6039aebda9b249f0f29ce429",
+    "duration": 27.69
+  },
+  "year-1965": {
+    "hash": "df042e3dc39de2ae76a7518aac8319fff845bc382c0e2b6190b694eefc80e66b",
+    "duration": 41.46
+  },
+  "year-1966": {
+    "hash": "be2e22490510837b296e1344cd816202bed12a056fd868ee1e7b99f90d423f5b",
+    "duration": 39.03
+  },
+  "year-1967": {
+    "hash": "3835a1bf484413fba6d399098b9fca701934a2db1fe24e126e6de7466ee744cb",
+    "duration": 43.13
+  },
+  "chapter-05": {
+    "hash": "aabb2f96aba5582c4e5574ccb4a6a5c6c54c5bd543db1ca5df259f1a414a265a",
+    "duration": 25.76
+  },
+  "year-1968": {
+    "hash": "28189bd7d0b64ec8dfcc7493cd354a127a7fc46c90e958ac40e9ac4464786010",
+    "duration": 41.01
+  },
+  "year-1969": {
+    "hash": "a03b44e0fc3eb3b0c3a4e5f0adff5ea1e72533d08029b53d9c5c4e9922f89a70",
+    "duration": 38.95
+  },
+  "year-1970": {
+    "hash": "6f32a8395a749b2f0bb62860f10bf812ab0b33de03ed865619a727b33d2ce85a",
+    "duration": 41.27
+  },
+  "chapter-06": {
+    "hash": "26d356c6e38ff0f228522d5d015467b91cc507107b2bf23640078a5bbce3136c",
+    "duration": 25.39
+  },
+  "year-1971": {
+    "hash": "09e26f1186bafab8d71aeedad61fa55259af8120f190f67d4a5edeaf9c05fdc8",
+    "duration": 42.34
+  },
+  "year-1972": {
+    "hash": "efd9968aa450b41deb5ab7ae916948ba32f0da60a728f9fcaad082828a98849f",
+    "duration": 40.31
+  },
+  "year-1973": {
+    "hash": "49fd170e8719ac92e263a6a75a79c5a11f0acd4201a2926c6540e40f7294c216",
+    "duration": 44.15
+  },
+  "chapter-07": {
+    "hash": "96de3fabcaa033c0388afeac2342b68e581fb43a87cd3bac1089087e7e1e48d6",
+    "duration": 26.38
+  },
+  "year-1974": {
+    "hash": "4f7cee1ca5bdba20dda6c9f96c5fc45090386de3614b97eaf198477cf6c24378",
+    "duration": 44.17
+  },
+  "year-1975": {
+    "hash": "33f87f575859a160410dc56585e7bd3367c7c22387a8e57c0230f3ad58605ca6",
+    "duration": 45.48
+  },
+  "year-1976": {
+    "hash": "48db5ec10318628c4720c1a024f3d7eaf8beec2fb51db9e2056aff49098099ef",
+    "duration": 41.59
+  },
+  "chapter-08": {
+    "hash": "516fc598833285bbe8ec892d31f8b82e5deb220306e8a031d2204ba0fa4eef19",
+    "duration": 25.7
+  },
+  "year-1977": {
+    "hash": "7b96b511ae690a1277609a2d5b30c7c83a7607519d66a3233eec42cc041b0d8e",
+    "duration": 43.08
+  },
+  "year-1978": {
+    "hash": "f2e3019ac744c30f01972b08200bcf2b4b72c49ff5dcd70bfd73a58496b53e4a",
+    "duration": 44.72
+  },
+  "year-1979": {
+    "hash": "bb871727410a6d4c0e37b760596eab142fa60e2d04045be0fc792c347f9e7e37",
+    "duration": 44.3
+  },
+  "chapter-09": {
+    "hash": "b5c9c48512e70c2e1baf67f54ac7df7364ef1e81666bea24382972d4ad884a86",
+    "duration": 26.96
+  },
+  "year-1980": {
+    "hash": "c1675a22553c3ce4da50408b16c2cb0903e76805a101ca26d6050499387e10d9",
+    "duration": 44.2
+  },
+  "year-1981": {
+    "hash": "7b66f0b7b8a0a6958fac8e8b7599e4f00b20b18d05ac0d4e205182158a0aea8e",
+    "duration": 43.34
+  },
+  "year-1982": {
+    "hash": "885fe855f859e77f24009a10c6a7c9be1233a80d66cddd5d0587f5fbf9b4c630",
+    "duration": 42.58
+  },
+  "chapter-10": {
+    "hash": "a99041c70c7bd3457edfb2b2bd03d9ee5c24faea06536bf3186d9ca7e5535f0c",
+    "duration": 27.22
+  },
+  "year-1983": {
+    "hash": "f844ada3fc36af4af3f7b00d03c7f88254e5727be5105f8c2205155aa0907e04",
+    "duration": 44.46
+  },
+  "year-1984": {
+    "hash": "5b924814282e51f3db82b2a3227ab08a4138064820674fabbae891dc4abf4b2f",
+    "duration": 46.18
+  },
+  "year-1985": {
+    "hash": "50e4879cbdcccd7ad3fc4cbb83debc56aa976b36c59dd2a77132cc5ae6545e32",
+    "duration": 40.72
+  },
+  "chapter-11": {
+    "hash": "e1a3209aea73f851231051fdd20a14dff77354ba0020c036094d30942325c3f8",
+    "duration": 27.4
+  },
+  "year-1986": {
+    "hash": "862e1175fc9449dd310c7af87596286540702f340d9dd338a7f7712e3ee55ae7",
+    "duration": 43.0
+  },
+  "year-1987": {
+    "hash": "aa0975aa95699571f0b7133b536f084d85a55f731c2d12995bce9cc72c7c5417",
+    "duration": 41.72
+  },
+  "year-1988": {
+    "hash": "67b498b45649f78a149ce9031b01f33ab4c4a7d850b4ffa01da4b48e5aa7ee0d",
+    "duration": 45.35
+  },
+  "chapter-12": {
+    "hash": "6bb4235e816749beff37e1064bd78421c4db57248b8547c810e7f297f2b91919",
+    "duration": 28.42
+  },
+  "year-1989": {
+    "hash": "0f55f7ac5d81e0cbbd12bd024512ee43d523171331f16821bee1c2c8d9b39d23",
+    "duration": 43.21
+  },
+  "year-1990": {
+    "hash": "3b8cf48208c940ee6c5a9b5e83856834770e9d4cec4ab46e77367079c017b152",
+    "duration": 43.99
+  },
+  "year-1991": {
+    "hash": "64f582f063c1b3fece1bd41f7456bb4fdef0171e9aca5ea669240beda5ae1568",
+    "duration": 46.29
+  },
+  "chapter-13": {
+    "hash": "37cadf3e940ecfc2ef718d561bf40e8f283cea60aa3edac33c205f84ca3ae1fd",
+    "duration": 29.2
+  },
+  "year-1992": {
+    "hash": "39b2c1c9c46a633055928162aaec026e1cefcfe68c920e5b7f289e8204080ba9",
+    "duration": 44.85
+  },
+  "year-1993": {
+    "hash": "38fec162dfcc46c6653f13153a632d9afbefad450cc7dae53d8deb7a936fdfdf",
+    "duration": 42.48
+  },
+  "year-1994": {
+    "hash": "01ec60e3bc92867217ab08ce528b21d3069dd94c558bbc6c61b82738b7b9a671",
+    "duration": 41.95
+  },
+  "chapter-14": {
+    "hash": "be1e6257b403df2cdf699b9e811eca7036f9775e2f874c232a5d68126a0bf098",
+    "duration": 26.91
+  },
+  "year-1995": {
+    "hash": "2e61b1038027f6d82d33e27ce1b69b7aa612a6f7bf553bf504971ff41f3e04fe",
+    "duration": 43.47
+  },
+  "year-1996": {
+    "hash": "5fd9f02b556accfad18d0de5e044b68dfc8afbd24117ee9b0e9bc6bb768b39fc",
+    "duration": 45.79
+  },
+  "year-1997": {
+    "hash": "0da6ef1899b30ac6d8599baa8306274dda889b9bb41b9d78102717ca37ae3de7",
+    "duration": 39.63
+  },
+  "chapter-15": {
+    "hash": "2f2c08fc090f3f87ac5344758f7721c819e42a8804b484837be4a1d9e7f292c2",
+    "duration": 25.78
+  },
+  "year-1998": {
+    "hash": "12c79f01157c9a8df000cbb3e2daf78bb6ac1b6ce393c24737bd36adc87998f1",
+    "duration": 42.14
+  },
+  "year-1999": {
+    "hash": "dc1cfe76d4b34b668b69914de5185937dc739f5c180fc3da002ebbfc72de3c09",
+    "duration": 45.61
+  },
+  "year-2000": {
+    "hash": "81b74fc61aeaf019bd638de44678996e2dc46650b0cc46b38b3cc3cb029cbd0c",
+    "duration": 43.49
+  },
+  "chapter-16": {
+    "hash": "f8a4d0b3a0b42fa467e8899db0970d8ee0ee2ef2267bed5895745ed764a0488f",
+    "duration": 25.81
+  },
+  "year-2001": {
+    "hash": "1b16dfe3b8c1390b753276071ab76791ddf5d2b176e93d9d1725f56ecf66db50",
+    "duration": 43.28
+  },
+  "year-2002": {
+    "hash": "c7f71278c5be2e03c53b06e6e37c8a68cedcf898d8dd82b5aa6ed9f393e52550",
+    "duration": 44.15
+  },
+  "year-2003": {
+    "hash": "2bca370884cef083f445c1900b0ec3f15bbbd2fe0ca932acae241c197c2fb29c",
+    "duration": 43.86
+  },
+  "chapter-17": {
+    "hash": "07b4d6ad580af5b2286bc13e5594ce29833b9ef5d0f1101bf27667d251e9b507",
+    "duration": 26.93
+  },
+  "year-2004": {
+    "hash": "1d6013586dd31f09fcb1d11a812358b6527853aeec1f2a309a36c73ce19cfda9",
+    "duration": 42.11
+  },
+  "year-2005": {
+    "hash": "fc8c7e8fd5ed97b3b773fdd284346aa730c0df4bee93a63410e052782e3881ee",
+    "duration": 41.06
+  },
+  "year-2006": {
+    "hash": "23eacf37d9c3dca0c215ffa3f7e4b0fe963f2a9d46ad660f789e352183561b8e",
+    "duration": 44.67
+  },
+  "chapter-18": {
+    "hash": "e3e1033ee03108b0d9ed5fca6e0250ea27e0c1fe770c931904f998cca0a84c63",
+    "duration": 27.82
+  },
+  "year-2007": {
+    "hash": "0d06a6842ef38a1df590d7dad0ed0197f4b06759a121a7c22263ba07a712ca60",
+    "duration": 45.06
+  },
+  "year-2008": {
+    "hash": "895f68cb661c53682ef9aca8706560f2ca5afe785bcf2d98af32355c3d8c4f9f",
+    "duration": 44.17
+  },
+  "year-2009": {
+    "hash": "0c1dccb86b039c47fdf1c971e121bd4470f0e69dfeacddc2ac9e72f8d47b3974",
+    "duration": 43.0
+  },
+  "chapter-19": {
+    "hash": "ca8b0736d158ed0c38605d2e765c7152386ce39125b3640db668097ee40e7a1f",
+    "duration": 27.77
+  },
+  "year-2010": {
+    "hash": "c317034996a8c3f8298d5043c4bd098ac398eb93be4a26b008faeea37eefd22b",
+    "duration": 42.37
+  },
+  "year-2011": {
+    "hash": "93c0e6fc2f4189f4e7210b80228db5dd434349bf58dbbdd4b49f6938e3291334",
+    "duration": 41.9
+  },
+  "year-2012": {
+    "hash": "99289f99c6c0c0ccdc1b645f43892aafd4bc779e494c8f85cabb986178122e7e",
+    "duration": 42.16
+  },
+  "chapter-20": {
+    "hash": "f5e6fa5507ad8df14a08280fe5c9c6be789f14e12c48ad3667277453e1202fd5",
+    "duration": 26.72
+  },
+  "year-2013": {
+    "hash": "3a9638cba3eab5cf2d148093fdeb2db0fadb1b0645d5d134f198da5918e8e932",
+    "duration": 42.76
+  },
+  "year-2014": {
+    "hash": "f3db76496b3c676fb40a862e7ba3270e57a81d6d45060fd450831b6cc804a895",
+    "duration": 41.72
+  },
+  "year-2015": {
+    "hash": "d285f36f8e81809f18023395b4ea0477666dac7cdd744868571b2aab6cf5d1c6",
+    "duration": 47.26
+  },
+  "chapter-21": {
+    "hash": "37aba1896f855a909cadc86582e78c57dd7a3a1f7802e074cef0d1f8e905c136",
+    "duration": 27.14
+  },
+  "year-2016": {
+    "hash": "7a11ce708bdc2c1dccd3c892dbab737cdb160ab91ac5b4158cef657c4fc87a93",
+    "duration": 44.49
+  },
+  "year-2017": {
+    "hash": "abdb504f24a46deaec8958a4f6736c69955093b10ec55899a4aa2392959ed92e",
+    "duration": 44.83
+  },
+  "year-2018": {
+    "hash": "c350f0c1178b6828ed783738fb04926cf3b2856336c57980989e5f9eadd5be55",
+    "duration": 45.14
+  },
+  "chapter-22": {
+    "hash": "431ce23ae28d5e18a096afc80b0a714a3a1be69b4d86c50681e48f6488111ac9",
+    "duration": 26.28
+  },
+  "year-2019": {
+    "hash": "8b0cfde21db9f8baadfd08c489223ab06c9c45f7859c12ccc2c2a1cccd4513d2",
+    "duration": 41.48
+  },
+  "year-2020": {
+    "hash": "05d3b33fa77aa766c36e5fade3e9f5b15a5c3019b8574903a4e09677248ba943",
+    "duration": 44.62
+  },
+  "year-2021": {
+    "hash": "f5b75568ccaa90f02fd2e3376d130ee360c51862ed57e1159eab2c6ab74abf11",
+    "duration": 41.64
+  },
+  "chapter-23": {
+    "hash": "143ed31d8f5b4b2782b9274171a7651426a05553903b98ffa9a6bd9ce339cb9f",
+    "duration": 28.24
+  },
+  "year-2022": {
+    "hash": "4987ea22289b7e13d442b1698c2fef77f9f6b68982f3ac07f6bab6f6cdbda42b",
+    "duration": 41.69
+  },
+  "year-2023": {
+    "hash": "6d9d3b20544880582c23579b842872774730e6e7617440c1a92cd27b69bfa152",
+    "duration": 41.72
+  },
+  "year-2024": {
+    "hash": "da4e95256f17da9793bcc147401395f058376576566fb78f62547b3a585c22f3",
+    "duration": 43.23
+  },
+  "chapter-24": {
+    "hash": "86ce5418fb670b08f9386a08eba8a9be5ad61c6202ea6555fc85f05f6c774a84",
+    "duration": 26.49
+  },
+  "year-2025": {
+    "hash": "c444866d7d06acb8cb15460e7343c484e2a9dfff5987c0b8f628baf4bdc2c707",
+    "duration": 43.7
+  },
+  "year-2026": {
+    "hash": "38ec3e2ff1154221ed17bfe6df30fcc8d2c7bd3aec6f1719f57e261ffd0ee517",
+    "duration": 53.16
+  },
+  "chapter-25": {
+    "hash": "824c7fedf0632bb8f5168fde13c1512d6e3a042638d599f639260c7405502bfc",
+    "duration": 45.32
+  }
+}
